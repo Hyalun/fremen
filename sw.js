@@ -1,5 +1,5 @@
 // Offline support. VERSION changes whenever the app changes, which replaces the old cache.
-const VERSION = 'd4b0577e84af';
+const VERSION = '7d0beba46175';
 const CACHE = `fremen-${VERSION}`;
 const FONTS = 'fremen-fonts';
 const FILES = ["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","splash-1170x2532.png"];
